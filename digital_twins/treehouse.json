@@ -1,0 +1,113 @@
+{
+  "schema_version": "dao_digital_twin_v0.2",
+  "last_verified_utc": "2026-12-22",
+  "twin_mode": "prescriptive",
+  "honesty_banner": "Simulated governance is not operational governance. This twin declares intended behavior for a sovereign homestead compute node. All outcomes are hypotheses until verified against physical infrastructure under real scarcity.",
+  "dao": {
+    "id": "treehouse",
+    "name": "Treehouse Sovereign Homestead Node",
+    "category": ["Off-grid infrastructure", "Homestead compute", "Governance sovereignty"],
+    "primary_substrate": "Physical homestead (solar array, battery bank, compute hardware) with network-isolation capability",
+    "governance_token": null,
+    "membership_basis": "resource_contribution_and_presence; no token-weighted voting",
+    "governance_stack": {
+      "constitutional_kernel": {
+        "zone": 1,
+        "role": "validates every agent action before execution; fraud-proof audit trail",
+        "implementation": "governance plugin intercepting action dispatch"
+      },
+      "local_sovereignty": {
+        "zone": 2,
+        "role": "homestead node retains final authority over local resource allocation",
+        "constraint": "cannot be overridden by cross-network consensus"
+      },
+      "cross_network_interoperability": {
+        "zone": 3,
+        "role": "outbound handshake before cross-network coordination; credential checks fire pre-coordination, not post-inbound only"
+      },
+      "participant_model": {
+        "zone": 7,
+        "type": "Participant",
+        "pillar_states": ["scope", "assess", "remedy", "verify", "close"],
+        "hard_invariants": [
+          {
+            "gate": "A",
+            "physical_constraint": "no exit record may be emitted without a preceding assess-step timestamp"
+          },
+          {
+            "gate": "B",
+            "physical_constraint": "closure requires verify-step hash matching the initiate-step hash chain"
+          },
+          {
+            "gate": "C",
+            "physical_constraint": "anti-diffusion floor: participant gains may not decrease during closure under a fault window shorter than the pipeline's measured duration"
+          }
+        ],
+        "closure_pipeline_steps": 7,
+        "anti_diffusion_floor": "rushed exits erode pillar gains; compression under fault pressure is a named falsification condition"
+      },
+      "escalation_triggers": {
+        "zone": 8,
+        "reuse": "black-swan injection module",
+        "triggers": ["T10", "T11", "T12"],
+        "mapping": "energy states to operational severity levels"
+      }
+    },
+    "treasury": {
+      "treasury_controller": "energy-state controller + T10-T12 escalation chain",
+      "spending_mechanism": "resource allocation decisions gated by Constitutional Kernel validation",
+      "notes": ["treasury is physical: battery capacity, compute cycles, bandwidth; not fungible tokens"]
+    },
+    "membership": {
+      "member_types": [
+        {
+          "type": "autonomy_bearing_agent",
+          "who": "agents with consent gates before constraint application",
+          "rights": ["refuse tasks", "initiate exit (T1)", "require credential revocation on departure"]
+        },
+        {
+          "type": "agency_only_agent",
+          "who": "agents with post-hoc audit only",
+          "rights": ["execute assigned tasks", "emit audit records"]
+        },
+        {
+          "type": "human_operator",
+          "who": "homestead resident(s)",
+          "rights": ["override any automated decision", "initiate emergency isolation"]
+        }
+      ]
+    },
+    "proposal_process": {
+      "stages": [
+        {"stage": "intent", "platform": "local log", "typical_duration": "seconds"},
+        {"stage": "kernel_validation", "platform": "Constitutional Kernel", "typical_duration": "milliseconds"},
+        {"stage": "execution", "platform": "local hardware", "typical_duration": "seconds to minutes"},
+        {"stage": "audit_commit", "platform": "hash-linked log + external seal", "typical_duration": "seconds"}
+      ],
+      "proposal_types": ["resource allocation", "policy change", "exit event", "isolation trigger"]
+    },
+    "simulation_parameters": {
+      "governance": {
+        "vote_weight": "none; consensus replaced by kernel validation + human override",
+        "fault_window_minutes": 10,
+        "compression_test": "full seven-step pipeline must complete green inside fault window or constitution is falsified",
+        "determinism_requirement": "paired pilot seeds must reproduce identical outcomes before confirmatory runs"
+      },
+      "energy": {
+        "t10_threshold": "battery state of charge below operational minimum",
+        "t11_threshold": "sustained generation deficit over rolling window",
+        "t12_threshold": "isolation event or hardware failure requiring full shutdown"
+      }
+    },
+    "external_seal_requirement": {
+      "item": 3,
+      "mechanism": "S3 Object Lock or DarkMatter proof bundles outside the system boundary",
+      "rationale": "anti-diffusion floor and meaningful-exit test are self-referential without an external witness"
+    },
+    "sources": [
+      {"title": "sovereign-node-governance-spec.md", "url": "https://github.com/jaredlknowlton81/pi-brain"},
+      {"title": "sovereign-node-experiment-a-criteria.md", "url": "https://github.com/jaredlknowlton81/pi-brain/blob/main/research/sovereign-node/sovereign-node-experiment-a-criteria.md"},
+      {"title": "TREEHOUSE_DAO_IMPLEMENTATION_ROADMAP", "url": "https://github.com/jaredlknowlton81/pi-brain"}
+    ]
+  }
+}
