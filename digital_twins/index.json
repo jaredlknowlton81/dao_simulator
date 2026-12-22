@@ -1,131 +1,97 @@
 {
   "schema_version": "dao_digital_twin_v0.2",
-  "generated_utc": "2026-02-12T08:35:39Z",
-  "count": 14,
+  "generated_utc": "2026-12-22T16:00:00Z",
+  "count": 15,
   "daos": [
     {
       "id": "uniswap",
       "name": "Uniswap DAO",
-      "category": [
-        "DeFi",
-        "DEX"
-      ],
+      "category": ["DeFi", "DEX"],
       "file": "uniswap.json"
     },
     {
       "id": "compound",
       "name": "Compound DAO",
-      "category": [
-        "DeFi",
-        "Lending"
-      ],
+      "category": ["DeFi", "Lending"],
       "file": "compound.json"
     },
     {
       "id": "aave",
       "name": "Aave DAO",
-      "category": [
-        "DeFi",
-        "Lending"
-      ],
+      "category": ["DeFi", "Lending"],
       "file": "aave.json"
     },
     {
       "id": "arbitrum",
       "name": "Arbitrum DAO",
-      "category": [
-        "Layer 2",
-        "Ecosystem governance"
-      ],
+      "category": ["Layer 2", "Ecosystem governance"],
       "file": "arbitrum.json"
     },
     {
       "id": "optimism",
       "name": "Optimism Collective",
-      "category": [
-        "Layer 2",
-        "Bicameral governance",
-        "Public goods"
-      ],
+      "category": ["Layer 2", "Bicameral governance", "Public goods"],
       "file": "optimism.json"
     },
     {
       "id": "ens",
       "name": "ENS DAO",
-      "category": [
-        "Identity",
-        "Naming",
-        "Public goods"
-      ],
+      "category": ["Identity", "Naming", "Public goods"],
       "file": "ens.json"
     },
     {
       "id": "lido",
       "name": "Lido DAO",
-      "category": [
-        "Staking",
-        "DeFi infrastructure"
-      ],
+      "category": ["Staking", "DeFi infrastructure"],
       "file": "lido.json"
     },
     {
       "id": "gitcoin",
       "name": "Gitcoin DAO",
-      "category": [
-        "Public goods",
-        "Grants"
-      ],
+      "category": ["Public goods", "Grants"],
       "file": "gitcoin.json"
     },
     {
       "id": "maker_sky",
       "name": "MakerDAO / Sky Ecosystem Governance",
-      "category": [
-        "Stablecoin",
-        "DeFi",
-        "Protocol governance"
-      ],
+      "category": ["Stablecoin", "DeFi", "Protocol governance"],
       "file": "maker_sky.json"
     },
     {
       "id": "curve",
       "name": "Curve DAO",
-      "category": [
-        "DeFi"
-      ],
+      "category": ["DeFi"],
       "file": "curve.json"
     },
     {
       "id": "nouns",
       "name": "Nouns DAO",
-      "category": [
-        "DeFi"
-      ],
+      "category": ["DeFi"],
       "file": "nouns.json"
     },
     {
       "id": "balancer",
       "name": "Balancer",
-      "category": [
-        "DeFi"
-      ],
+      "category": ["DeFi"],
       "file": "balancer.json"
     },
     {
       "id": "dydx",
       "name": "Dydx",
-      "category": [
-        "DeFi"
-      ],
+      "category": ["DeFi"],
       "file": "dydx.json"
     },
     {
       "id": "sushiswap",
       "name": "Sushiswap",
-      "category": [
-        "DEX"
-      ],
+      "category": ["DEX"],
       "file": "sushiswap.json"
+    },
+    {
+      "id": "treehouse",
+      "name": "Treehouse Sovereign Homestead Node",
+      "category": ["Off-grid infrastructure", "Homestead compute", "Governance sovereignty"],
+      "file": "treehouse.json"
     }
   ]
 }
